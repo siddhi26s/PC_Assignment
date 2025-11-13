@@ -1,4 +1,4 @@
-// Siddi Sahu 25070521067
+// Siddhi Shahu 25070521067
 
 #include <math.h>
 #include <stdio.h>
@@ -22,15 +22,15 @@ void main() {
   }
 
   mean = sum / n;
-  float k = 0;
+
 
   for (i = 0; i < n; i++) {
-    k = k + ((arr[i] - mean) * (arr[i] - mean) / n);
+    variance = variance + ((arr[i] - mean) * (arr[i] - mean) / n);
   }
 
-  deviation = sqrt(k);
+  deviation = sqrt(variance);
 
   printf("Mean = %.2f\n", mean);
-  printf("Variance = %.2f\n", k);
+  printf("Variance = %.2f\n", variance);
   printf("Deviation  = %.2f\n", deviation);
 }

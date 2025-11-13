@@ -1,9 +1,9 @@
-// Siddi Sahu 25070521067
+// Siddhi Shahu 25070521067
 
 #include <stdio.h>
 
 void main() {
-  int n, sump = 0, sumn = 0, i;
+  int n, sumPositive = 0, sumNegative = 0, i;
   scanf("%d", &n);
   int arr[n];
   for (i = 0; i < n; i++) {
@@ -13,11 +13,11 @@ void main() {
   }
   for (i = 0; i < n; i++) {
     if (arr[i] > 0) {
-      sump = sump + arr[i];
+      sumPositive = sumPositive + arr[i];
     } else {
-      sumn = sumn + arr[i];
+      sumNegative = sumNegative + arr[i];
     }
   }
-  printf("%d\n", sump);
-  printf("%d\n", sumn);
+  printf("%d\n", sumPositive);
+  printf("%d\n", sumNegative);
 }

@@ -1,4 +1,4 @@
-// Siddi Sahu 25070521067
+// Siddhi Shahu 25070521067
 
 #include <math.h>
 #include <stdio.h>
